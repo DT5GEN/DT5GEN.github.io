@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.smradio",
+      "sha256_cert_fingerprints": [
+        "7F:D1:94:8A:1C:09:C8:1A:29:E9:BD:7E:2E:2C:FE:A4:08:EB:41:78:4F:A3:92:8E:1D:B6:9D:17:9E:FC:EB:C0"
+      ]
+    }
+  }
+]
